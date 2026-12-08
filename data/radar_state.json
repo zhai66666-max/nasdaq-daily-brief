@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run_ts": "2026-12-05T11:49:26.267323+08:00",
+  "last_run_ts": "2026-12-08T15:52:27.402482+08:00",
   "alerts": {
     "QQQM": {
       "dd_historical": {
@@ -71,16 +71,16 @@
     "EWY": {
       "dd_historical": {
         "0.2": {
-          "last_alerted": "2026-12-01",
-          "last_value": 0.3245,
+          "last_alerted": "2026-12-08",
+          "last_value": 0.3424,
           "breach_start": "2026-10-13",
-          "consecutive_days": 40
+          "consecutive_days": 41
         },
         "0.3": {
           "last_alerted": "2026-12-05",
-          "last_value": 0.3245,
+          "last_value": 0.3424,
           "breach_start": "2026-12-05",
-          "consecutive_days": 1
+          "consecutive_days": 2
         },
         "0.4": {
           "last_alerted": null,
@@ -115,10 +115,10 @@
     "EWT": {
       "dd_historical": {
         "0.2": {
-          "last_alerted": "2026-12-01",
-          "last_value": 0.2386,
+          "last_alerted": "2026-12-08",
+          "last_value": 0.2808,
           "breach_start": "2026-11-17",
-          "consecutive_days": 15
+          "consecutive_days": 16
         },
         "0.3": {
           "last_alerted": null,
@@ -203,16 +203,16 @@
     "EWZ": {
       "dd_historical": {
         "0.2": {
-          "last_alerted": "2026-12-01",
-          "last_value": 0.3107,
+          "last_alerted": "2026-12-08",
+          "last_value": 0.3138,
           "breach_start": "2026-10-27",
-          "consecutive_days": 30
+          "consecutive_days": 31
         },
         "0.3": {
           "last_alerted": "2026-12-04",
-          "last_value": 0.3107,
+          "last_value": 0.3138,
           "breach_start": "2026-12-04",
-          "consecutive_days": 3
+          "consecutive_days": 4
         },
         "0.4": {
           "last_alerted": null,
@@ -226,15 +226,15 @@
       "dd_historical": {
         "0.2": {
           "last_alerted": "2026-12-04",
-          "last_value": 0.3004,
+          "last_value": 0.3015,
           "breach_start": "2026-09-25",
-          "consecutive_days": 82
+          "consecutive_days": 83
         },
         "0.3": {
           "last_alerted": "2026-12-03",
-          "last_value": 0.3004,
+          "last_value": 0.3015,
           "breach_start": "2026-11-19",
-          "consecutive_days": 13
+          "consecutive_days": 14
         },
         "0.4": {
           "last_alerted": null,
@@ -248,15 +248,15 @@
       "dd_historical": {
         "0.2": {
           "last_alerted": "2026-12-04",
-          "last_value": 0.3705,
+          "last_value": 0.3501,
           "breach_start": "2026-10-09",
-          "consecutive_days": 46
+          "consecutive_days": 47
         },
         "0.3": {
           "last_alerted": "2026-12-04",
-          "last_value": 0.3705,
+          "last_value": 0.3501,
           "breach_start": "2026-11-13",
-          "consecutive_days": 17
+          "consecutive_days": 18
         },
         "0.4": {
           "last_alerted": null,
@@ -270,15 +270,15 @@
       "dd_historical": {
         "0.2": {
           "last_alerted": "2026-12-04",
-          "last_value": 0.2994,
+          "last_value": 0.302,
           "breach_start": "2026-10-09",
-          "consecutive_days": 46
+          "consecutive_days": 47
         },
         "0.3": {
-          "last_alerted": null,
-          "last_value": null,
-          "breach_start": null,
-          "consecutive_days": 0
+          "last_alerted": "2026-12-08",
+          "last_value": 0.302,
+          "breach_start": "2026-12-08",
+          "consecutive_days": 1
         },
         "0.4": {
           "last_alerted": null,
